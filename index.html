@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100d18">
+<meta name="description" content="Divine Darshan — devotional wallpapers, live backgrounds and ringtones. Made by Sudarsanan K R.">
+<title>DIVINE DARSHAN — Wallpapers & Ringtones</title>
+<style>
+:root{--bg:#0d0a13;--surface:#171220;--surface2:#21192d;--surface3:#2b2039;--gold:#e9c477;--gold2:#f7dda0;--text:#fff8e9;--muted:#b8adc7;--line:#382d45;--pink:#d99bbd;--green:#8bd4a7;--danger:#ff9b9b;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#3b2450 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:86px}
+button,input{font:inherit}button{cursor:pointer}a{color:inherit}
+.topbar{position:sticky;top:0;z-index:20;background:#100d18ed;backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:12px max(16px,calc((100vw - 1180px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}.brandmark{width:40px;height:40px;border-radius:14px;background:linear-gradient(145deg,#f2d48e,#a87836);color:#24172c;display:grid;place-items:center;font-size:23px;box-shadow:0 5px 22px #e8c47730}.brandname{font-weight:900;letter-spacing:1px;color:var(--gold);font-size:18px;line-height:1.1}.brandname small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;font-weight:600;margin-top:5px}
+.top-actions{display:flex;gap:8px}.iconbtn{border:1px solid var(--line);background:var(--surface2);color:var(--text);border-radius:12px;width:40px;height:40px;display:grid;place-items:center;font-size:18px}
+.wrap{max-width:1180px;margin:auto;padding:0 18px}
+.hero{padding:28px 0 18px;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+h1{font:700 clamp(36px,5.5vw,62px)/1.02 Georgia,serif;margin:12px 0;color:#fff5df}.hero p{color:var(--muted);max-width:580px;line-height:1.7;margin:0 0 18px}
+.hero-visual{min-height:235px;border:1px solid #68523c;border-radius:25px;overflow:hidden;position:relative;background:linear-gradient(135deg,#382444,#171322 55%,#513329);display:flex;align-items:end;padding:20px}
+.hero-visual:before{content:"ॐ";position:absolute;inset:0;display:grid;place-items:center;color:#e9c477;font:clamp(95px,16vw,160px) Georgia;opacity:.78;text-shadow:0 5px 35px #e9c47755}
+.hero-caption{position:relative;z-index:1;text-shadow:0 2px 12px #000}.hero-caption strong{font:24px Georgia;display:block}.hero-caption span{color:#ead9b7;font-size:12px}
+.searchbox{display:flex;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:8px;margin:14px 0 12px}.searchbox input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--text);padding:9px;font-size:15px}.searchbox input::placeholder{color:#92869e}
+.primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#25192b;border:0;border-radius:12px;padding:11px 17px;font-weight:850}.secondary{background:var(--surface2);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:10px 14px;font-weight:700}
+.modebar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}.mode{background:var(--surface);border:1px solid var(--line);color:var(--muted);border-radius:14px;padding:13px 8px;font-weight:800}.mode .emoji{font-size:21px;display:block;margin-bottom:3px}.mode.active{background:#3a2b3c;border-color:var(--gold);color:var(--gold)}
+.chips{display:flex;gap:8px;overflow:auto;padding:4px 0 12px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{white-space:nowrap;background:var(--surface2);border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:8px 13px;font-size:12px;font-weight:700}.chip.active{background:var(--gold);border-color:var(--gold);color:#25192b}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:25px 0 13px}.sectionhead h2{font:26px Georgia;margin:0}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:12px}.count{color:var(--muted);font-size:11px;text-align:right}
+.notice{border:1px solid var(--line);border-radius:13px;background:#1b1524;padding:12px 14px;color:var(--muted);font-size:12px;line-height:1.6;margin:12px 0}
+.grid{columns:4 190px;column-gap:13px}.media-card{display:inline-block;width:100%;break-inside:avoid;margin:0 0 13px;border:1px solid var(--line);background:var(--surface);border-radius:15px;overflow:hidden;vertical-align:top;cursor:pointer;transition:transform .18s,border-color .18s}.media-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.media-card img,.media-card video{width:100%;height:auto;max-height:430px;display:block;object-fit:cover;background:#21192d}.media-card .meta{padding:10px 11px}.media-card strong{font-size:12px;line-height:1.4;display:block;overflow-wrap:anywhere}.media-card small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.audio-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.audio-card{border:1px solid var(--line);background:var(--surface);border-radius:15px;padding:13px;min-width:0}.audio-title{font-size:13px;font-weight:800;overflow-wrap:anywhere;margin-bottom:5px}.audio-sub{font-size:10px;color:var(--muted);margin-bottom:10px}.audio-card audio{width:100%;height:36px;filter:sepia(.2) saturate(.7)}
+.status{font-size:12px;color:var(--muted);padding:10px 2px;min-height:30px}.status.error{color:var(--danger)}.status.good{color:var(--green)}
+.center{text-align:center;padding:18px}.empty{padding:35px 15px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:15px}
+.fav-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.fav-item{background:var(--surface);border:1px solid var(--line);border-radius:13px;overflow:hidden}.fav-item img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}.fav-item button{width:100%;border:0;background:var(--surface2);color:var(--gold);padding:8px;font-size:11px}
+.modal{position:fixed;inset:0;z-index:50;background:#05030df2;display:none;align-items:center;justify-content:center;padding:14px}.modal.open{display:flex}.modalbox{width:min(850px,100%);max-height:94dvh;overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:13px}.modalhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.modalhead h3{font-size:14px;overflow-wrap:anywhere}.modalmedia{display:block;max-width:100%;max-height:65dvh;margin:8px auto;object-fit:contain;border-radius:10px}.modalbox audio{width:100%}.modalactions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.modalactions a{text-decoration:none}.modalnote{color:var(--muted);font-size:11px;line-height:1.55;margin-top:10px}
+.bottomnav{position:fixed;bottom:0;left:0;right:0;z-index:25;background:#100d18f2;border-top:1px solid var(--line);backdrop-filter:blur(16px);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.navitem{background:none;border:0;color:var(--muted);font-size:10px;font-weight:700;padding:5px 2px}.navitem b{display:block;font-size:19px;margin-bottom:2px}.navitem.active{color:var(--gold)}
+footer{text-align:center;color:var(--muted);font-size:11px;border-top:1px solid var(--line);padding:25px 15px;margin-top:30px}
+.hidden{display:none!important}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:12px;padding-top:20px}.hero-visual{min-height:160px}.grid{columns:2 140px}.audio-list{grid-template-columns:1fr}.fav-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.wrap{padding:0 13px}.topbar{padding:10px 13px}.brandname{font-size:16px}.searchbox{flex-wrap:wrap}.searchbox input{flex-basis:100%}.searchbox .primary{width:100%}.mode{font-size:11px}.mode .emoji{font-size:19px}.grid{columns:2 120px;column-gap:9px}.media-card{margin-bottom:9px}.media-card .meta{padding:8px}.media-card strong{font-size:11px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="#" aria-label="Divine Darshan home"><span class="brandmark">ॐ</span><span class="brandname">DIVINE DARSHAN<small>GODDESS • DEVI • GOD • KRISHNA</small></span></a>
+<div class="top-actions"><button class="iconbtn" id="favTop" title="Favorites">♡</button></div>
+</header>
+
+<main class="wrap" id="homePage">
+<section class="hero">
+<div><div class="eyebrow">A SACRED DIGITAL COLLECTION</div><h1>Bring the divine<br>closer.</h1><p>Discover devotional wallpapers, moving backgrounds and sacred sounds for your phone. Search by deity, mood or tradition.</p><div class="eyebrow">MADE WITH DEVOTION • BY SUDARSANAN K R</div></div>
+<div class="hero-visual"><div class="hero-caption"><strong>Faith • Devotion • Wisdom</strong><span>Your daily moment of divine inspiration</span></div></div>
+</section>
+
+<div class="searchbox"><input id="searchInput" type="search" placeholder="Search Krishna, Shiva, Durga, flute, temple bells…"><button class="primary" id="searchBtn">Search</button></div>
+
+<div class="modebar" role="tablist" aria-label="Media type">
+<button class="mode active" data-mode="wallpapers"><span class="emoji">🖼️</span>Wallpapers</button>
+<button class="mode" data-mode="live"><span class="emoji">🎞️</span>Live</button>
+<button class="mode" data-mode="ringtones"><span class="emoji">🎵</span>Ringtones</button>
+</div>
+
+<div class="chips" id="categories">
+<button class="chip active" data-query="Krishna">Krishna</button>
+<button class="chip" data-query="Radha Krishna">Radha Krishna</button>
+<button class="chip" data-query="Goddess Durga">Durga</button>
+<button class="chip" data-query="Hindu goddess Devi">Devi</button>
+<button class="chip" data-query="Lord Shiva">Shiva</button>
+<button class="chip" data-query="Lord Vishnu">Vishnu</button>
+<button class="chip" data-query="Lord Ganesha">Ganesha</button>
+<button class="chip" data-query="Lord Rama">Rama</button>
+<button class="chip" data-query="Lord Hanuman">Hanuman</button>
+<button class="chip" data-query="Goddess Lakshmi">Lakshmi</button>
+<button class="chip" data-query="Goddess Saraswati">Saraswati</button>
+<button class="chip" data-query="Lord Ayyappa">Ayyappa</button>
+<button class="chip" data-query="Lord Murugan">Murugan</button>
+<button class="chip" data-query="Hindu temple bells">Temple</button>
+</div>
+
+<section id="catalogue">
+<div class="sectionhead"><div><h2 id="sectionTitle">Krishna Wallpapers</h2><p id="sectionSub">Devotional images for your home and lock screen</p></div><div class="count" id="resultCount">Live public collection</div></div>
+<div class="status" id="status" aria-live="polite">Loading devotional collection…</div>
+<div class="grid" id="imageGrid"></div>
+<div class="audio-list hidden" id="audioGrid"></div>
+<div class="center"><button class="secondary" id="loadMore" hidden>Load more</button></div>
+<div class="notice">Media is discovered live from Wikimedia Commons. Each file belongs to its original contributor and may have its own licence. Open the source page to check attribution and reuse permissions before publishing or redistributing. Downloads depend on the original file and browser support.</div>
+</section>
+
+<section id="favoritesSection" class="hidden">
+<div class="sectionhead"><div><h2>Your Favorites</h2><p>Saved on this device</p></div></div>
+<div class="fav-grid" id="favoritesGrid"></div>
+<div class="empty hidden" id="emptyFav">No favorites saved yet. Tap ♡ on a wallpaper to save it here.</div>
+</section>
+</main>
+
+<footer>DIVINE DARSHAN · Devotional Wallpapers & Ringtones<br>Made with devotion by <strong>Sudarsanan K R</strong></footer>
+
+<nav class="bottomnav" aria-label="Main navigation">
+<button class="navitem active" data-page="home"><b>⌂</b>Home</button>
+<button class="navitem" data-page="wallpapers"><b>▧</b>Wallpapers</button>
+<button class="navitem" data-page="ringtones"><b>♫</b>Sounds</button>
+<button class="navitem" data-page="favorites"><b>♡</b>Favorites</button>
+</nav>
+
+<div class="modal" id="previewModal" role="dialog" aria-modal="true">
+<div class="modalbox">
+<div class="modalhead"><h3 id="previewTitle">Preview</h3><button class="iconbtn" id="closeModal" aria-label="Close">✕</button></div>
+<div id="previewContent"></div>
+<div class="modalactions" id="previewActions"></div>
+<div class="modalnote" id="previewNote"></div>
+</div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const COMMONS='https://commons.wikimedia.org/w/api.php';
+let mode='wallpapers',term='Krishna',continuation=null,busy=false,lastItems=[],activePage='home';
+const favKey='divineDarshanFavoritesV1';
+function setStatus(message,type=''){const el=$('status');el.textContent=message;el.className='status '+type}
+function commonsUrl(title){return 'https://commons.wikimedia.org/wiki/'+encodeURIComponent(title.replace(/ /g,'_'))}
+function readFavs(){try{return JSON.parse(localStorage.getItem(favKey)||'[]')}catch(e){return []}}
+function saveFavs(list){try{localStorage.setItem(favKey,JSON.stringify(list))}catch(e){}}
+function isFav(item){return readFavs().some(x=>x.page===item.page)}
+function toggleFav(item){let f=readFavs();if(f.some(x=>x.page===item.page))f=f.filter(x=>x.page!==item.page);else f.unshift(item);saveFavs(f);renderFavorites();return f.some(x=>x.page===item.page)}
+function safeName(s){return String(s||'').replace(/^File:/,'')}
+function itemFromPage(p){const i=p.imageinfo?.[0];if(!i)return null;return {title:safeName(p.title),url:i.url,thumb:i.thumburl||i.url,mime:i.mime||'',page:i.descriptionurl||commonsUrl(p.title),media:'file'}}
+function openPreview(item){
+ $('previewTitle').textContent=item.title;$('previewContent').innerHTML='';$('previewActions').innerHTML='';
+ if(item.mime&&item.mime.startsWith('audio/')){
+  const a=document.createElement('audio');a.controls=true;a.preload='none';a.src=item.url;$('previewContent').append(a);
+ }else if(item.mime&&item.mime.startsWith('video/')){
+  const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.src=item.url;v.className='modalmedia';$('previewContent').append(v);
+ }else{
+  const im=document.createElement('img');im.src=item.thumb||item.url;im.alt=item.title;im.className='modalmedia';$('previewContent').append(im);
+ }
+ const link=document.createElement('a');link.href=item.url;link.target='_blank';link.rel='noopener';link.textContent='Open original file ↗';link.className='secondary';
+ const source=document.createElement('a');source.href=item.page;source.target='_blank';source.rel='noopener';source.textContent='Source & licence';source.className='secondary';
+ const fav=document.createElement('button');fav.className='secondary';fav.textContent=isFav(item)?'♥ Saved':'♡ Save favorite';fav.onclick=()=>{const yes=toggleFav(item);fav.textContent=yes?'♥ Saved':'♡ Save favorite'};
+ $('previewActions').append(link,source,fav);
+ const dl=document.createElement('a');dl.href=item.url;dl.target='_blank';dl.rel='noopener';dl.download=safeName(item.title);dl.textContent='Download / open file ↓';dl.className='primary';$('previewActions').append(dl);
+ $('previewNote').textContent='Please check the original file page for its creator, licence and reuse conditions. Some browsers open the original file instead of downloading it.';
+ $('previewModal').classList.add('open');
+}
+function renderImageItems(items){
+ items.forEach(item=>{
+  const card=document.createElement('article');card.className='media-card';
+  const img=document.createElement('img');img.loading='lazy';img.src=item.thumb;img.alt=item.title;img.onerror=()=>card.remove();
+  const meta=document.createElement('div');meta.className='meta';const name=document.createElement('strong');name.textContent=item.title;const small=document.createElement('small');small.textContent='Wikimedia Commons · Preview';meta.append(name,small);card.append(img,meta);card.addEventListener('click',()=>openPreview(item));$('imageGrid').append(card);
+ });
+}
+function renderAudioItems(items){
+ items.forEach(item=>{
+  const card=document.createElement('article');card.className='audio-card';
+  const title=document.createElement('div');title.className='audio-title';title.textContent=item.title;
+  const sub=document.createElement('div');sub.className='audio-sub';sub.textContent='Wikimedia Commons · Audio preview';
+  const audio=document.createElement('audio');audio.controls=true;audio.preload='none';audio.src=item.url;
+  const actions=document.createElement('div');actions.style.marginTop='9px';const source=document.createElement('a');source.href=item.page;source.target='_blank';source.rel='noopener';source.textContent='Source & licence ↗';source.style.color='var(--gold)';source.style.fontSize='11px';
+  card.append(title,sub,audio,actions,source);$('audioGrid').append(card);
+ });
+}
+function setMode(next){
+ mode=next;document.querySelectorAll('.mode').forEach(b=>b.classList.toggle('active',b.dataset.mode===mode));
+ $('imageGrid').classList.toggle('hidden',mode==='ringtones');$('audioGrid').classList.toggle('hidden',mode!=='ringtones');
+ $('sectionTitle').textContent=term+' '+(mode==='wallpapers'?'Wallpapers':mode==='live'?'Live Wallpapers':'Ringtones');
+ $('sectionSub').textContent=mode==='wallpapers'?'Devotional images for your home and lock screen':mode==='live'?'Moving backgrounds and devotional videos':'Sacred sounds, chants and temple bells';
+ $('searchInput').placeholder=mode==='ringtones'?'Search flute, mantra, temple bells…':'Search Krishna, Shiva, Durga…';
+ search(term,true);
+}
+async function search(query,reset=true){
+ if(busy)return;const q=(query||'').trim();if(!q){setStatus('Enter a deity, sound or theme to search.','error');return}
+ if(reset){term=q;continuation=null;$('imageGrid').innerHTML='';$('audioGrid').innerHTML='';$('sectionTitle').textContent=q+' '+(mode==='wallpapers'?'Wallpapers':mode==='live'?'Live Wallpapers':'Ringtones');}
+ busy=true;$('loadMore').hidden=true;setStatus('Searching the public collection for “'+term+'”…');
+ try{
+  let gsrsearch=term;
+  if(mode==='ringtones')gsrsearch=term+' filetype:audio';
+  if(mode==='live')gsrsearch=term+' filetype:video';
+  const params=new URLSearchParams({action:'query',generator:'search',gsrsearch,gsrnamespace:'6',gsrlimit:'30',prop:'imageinfo',iiprop:'url|mime',iiurlwidth:'720',format:'json',origin:'*'});
+  if(!reset&&continuation)Object.entries(continuation).forEach(([k,v])=>params.set(k,v));
+  const response=await fetch(COMMONS+'?'+params.toString());if(!response.ok)throw new Error('Image collection returned '+response.status);
+  const data=await response.json();let pages=Object.values(data.query?.pages||{}).map(itemFromPage).filter(Boolean);
+  if(mode==='ringtones')pages=pages.filter(x=>x.mime.startsWith('audio/'));
+  else if(mode==='live')pages=pages.filter(x=>x.mime.startsWith('video/'));
+  else pages=pages.filter(x=>x.mime.startsWith('image/'));
+  if(mode==='ringtones')renderAudioItems(pages);else renderImageItems(pages);
+  continuation=data.continue||null;$('loadMore').hidden=!continuation;
+  const total=mode==='ringtones'?$ ('audioGrid').children.length:$('imageGrid').children.length;
+  $('resultCount').textContent=total+' items loaded';
+  setStatus(pages.length?'Results loaded. Tap an item to preview and open its source/licence.':'No matching files found in this search. Try another phrase.');
+ }catch(e){setStatus('Could not load results. Check your internet connection and try again. '+e.message,'error')}
+ finally{busy=false}
+}
+function renderFavorites(){
+ const grid=$('favoritesGrid');grid.innerHTML='';const list=readFavs();$('emptyFav').classList.toggle('hidden',list.length>0);
+ list.forEach(item=>{const card=document.createElement('div');card.className='fav-item';const img=document.createElement('img');img.src=item.thumb;img.alt=item.title;const btn=document.createElement('button');btn.textContent='Open preview';btn.onclick=()=>openPreview(item);card.append(img,btn);grid.append(card)});
+}
+function showPage(page){
+ activePage=page;$('favoritesSection').classList.toggle('hidden',page!=='favorites');$('catalogue').classList.toggle('hidden',page==='favorites');$('homePage').classList.toggle('hidden',page==='favorites'&&false);
+ document.querySelectorAll('.navitem').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
+ if(page==='favorites')renderFavorites();
+ if(page==='wallpapers')setMode('wallpapers');
+ if(page==='ringtones')setMode('ringtones');
+ if(page==='home'){setMode('wallpapers');window.scrollTo({top:0,behavior:'smooth'})}
+}
+$('searchBtn').addEventListener('click',()=>search($('searchInput').value,true));
+$('searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')search($('searchInput').value,true)});
+document.querySelectorAll('.mode').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');$('searchInput').value=b.dataset.query;search(b.dataset.query,true)}));
+$('loadMore').addEventListener('click',()=>search(term,false));
+document.querySelectorAll('.navitem').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+$('favTop').addEventListener('click',()=>showPage('favorites'));
+$('closeModal').addEventListener('click',()=>$('previewModal').classList.remove('open'));
+$('previewModal').addEventListener('click',e=>{if(e.target.id==='previewModal')e.currentTarget.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('previewModal').classList.remove('open')});
+search('Krishna',true);
+</script>
+</body>
+</html>
