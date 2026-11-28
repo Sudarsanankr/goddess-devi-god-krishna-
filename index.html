@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100d18">
+<title>DIVINE DARSHAN — Devotional Visual Discovery</title>
+<style>
+:root{--bg:#100d18;--panel:#1b1526;--panel2:#261d33;--gold:#edcc82;--text:#fff7e9;--muted:#b9aec7;--line:#40334e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#382344,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 system-ui,Arial;padding-bottom:75px}
+header{position:sticky;top:0;z-index:5;background:#100d18ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 15px;display:flex;align-items:center;gap:10px}
+.om{background:linear-gradient(135deg,#f8dfa0,#b98742);color:#291d2d;border-radius:13px;width:43px;height:43px;display:grid;place-items:center;font:28px Georgia}.brand b{display:block;color:var(--gold);letter-spacing:1px;font-size:16px}.brand small{color:var(--muted);letter-spacing:2px;font-size:9px}
+.wrap{max-width:1200px;margin:auto;padding:0 16px}.hero{padding:25px 0 17px;display:grid;grid-template-columns:1fr .8fr;gap:20px;align-items:center}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font:clamp(38px,6vw,64px)/1.02 Georgia;margin:10px 0}.hero p{color:var(--muted);max-width:580px}.heroart{min-height:175px;border:1px solid #79603d;border-radius:23px;background:radial-gradient(circle at center,#63442d,#24182f 65%,#171321);display:grid;place-items:center;text-align:center;color:var(--gold);font:92px Georgia;position:relative}.heroart span{position:absolute;bottom:12px;font:17px Georgia;color:#fff0d2}
+.searchbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:11px}.searchrow{display:flex;gap:8px}.searchrow input{flex:1;min-width:0;background:var(--panel2);border:1px solid var(--line);border-radius:11px;padding:13px;color:white;font-size:15px;outline:none}.btn{border:0;border-radius:11px;padding:11px 15px;background:var(--gold);color:#24182a;font-weight:850}.btn2{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.tabs,.chips{display:flex;gap:8px;overflow:auto;scrollbar-width:none}.tabs{margin:13px 0}.tab,.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:9px 13px;border-radius:12px;font-weight:750}.chip{border-radius:99px}.tab.active,.chip.active{background:var(--gold);color:#24182a;border-color:var(--gold)}.chips{padding:3px 0 12px}
+.head{display:flex;justify-content:space-between;align-items:end;margin:19px 0 9px;gap:10px}.head h2{font:26px Georgia;margin:0}.head small{color:var(--muted);font-size:11px}.status{color:var(--muted);font-size:12px;min-height:26px}.status.err{color:#ff9e9e}
+.masonry{columns:4 185px;column-gap:12px}.tile{display:inline-block;width:100%;break-inside:avoid;margin:0 0 12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer}.tile:hover{border-color:var(--gold);transform:translateY(-2px)}.tile img{display:block;width:100%;height:auto;min-height:110px;object-fit:cover;background:#251b31}.tile .cap{padding:8px 10px;font-size:12px;line-height:1.4}.tile .cap small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.playbadge{display:inline-block;color:var(--gold);font-weight:800;margin-right:4px}
+.empty{border:1px dashed var(--line);padding:27px 13px;text-align:center;border-radius:15px;color:var(--muted);font-size:13px}.hidden{display:none!important}
+.notice{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:16px;color:var(--muted);font-size:11px;line-height:1.55}.notice b{color:var(--gold)}
+.modal{display:none;position:fixed;inset:0;background:#05030df2;z-index:20;align-items:center;justify-content:center;padding:12px}.modal.open{display:flex}.modalbox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:12px;width:min(900px,100%);max-height:95dvh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center;gap:8px}.modalhead strong{font-size:13px}.modalhead button{background:var(--panel2);border:1px solid var(--line);color:white;border-radius:9px;padding:8px 12px}.modal img{display:block;max-width:100%;max-height:76dvh;margin:12px auto;border-radius:10px}.modal iframe,.modal video{display:block;width:100%;aspect-ratio:16/9;border:0;margin-top:12px;border-radius:10px;background:#000}.modal p{font-size:11px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:23px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#100d18f5;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:10px;z-index:6}nav button{border:0;background:none;color:var(--muted);font-weight:750}nav button.active{color:var(--gold)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:12px}.heroart{min-height:120px;font-size:65px}.masonry{columns:2 135px;column-gap:9px}.tile{margin-bottom:9px}.searchrow{flex-wrap:wrap}.searchrow input{flex-basis:100%}.searchrow button{width:100%}}
+</style></head>
+<body>
+<header><div class="om">ॐ</div><div class="brand"><b>DIVINE DARSHAN</b><small>GODDESS • DEVI • GOD • KRISHNA</small></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">DEVOTIONAL VISUAL DISCOVERY</div><h1>Discover the divine.</h1><p>Explore devotional images and long videos in one Pinterest-inspired gallery. Search and preview results without uploading files or entering API keys.</p><div class="eyebrow">MADE BY SUDARSANAN K R</div></div><div class="heroart">ॐ<span>Faith • Devotion • Wisdom</span></div></section>
+<section class="searchbox"><div class="searchrow"><input id="q" placeholder="Search Krishna, blue flute, Durga, Shiva temple…"><button class="btn" id="search">Search</button></div></section>
+<div class="tabs"><button class="tab active" data-kind="all">All</button><button class="tab" data-kind="image">Images</button><button class="tab" data-kind="video">Long videos</button></div>
+<div class="chips" id="chips"></div>
+<div class="head"><div><h2 id="title">Krishna Collection</h2><small>Visual discovery · scroll to explore</small></div><small id="count">0 results</small></div>
+<div class="status" id="status">Loading devotional images…</div>
+<div class="masonry" id="gallery"></div>
+<div class="empty hidden" id="empty">No results found. Try another deity name or search phrase.</div>
+<div class="notice"><b>About results:</b> Images are from Openverse's openly licensed catalog, with Wikimedia excluded. Each image has a source and license page. Long videos are discovered through Internet Archive and previewed here when an embeddable item is available. Search results may include imperfect deity matches; inspect the original source and license before reuse.</div>
+</main>
+<footer>DIVINE DARSHAN · Devotional Images & Long Videos<br>Made with devotion by Sudarsanan K R</footer>
+<nav><button class="active" data-nav="all">⌂ Home</button><button data-nav="image">▧ Images</button><button data-nav="video">▶ Videos</button></nav>
+<div class="modal" id="modal"><div class="modalbox"><div class="modalhead"><strong id="mtitle">Preview</strong><button id="close">✕</button></div><div id="mbody"></div><p id="mnote"></p></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const cats=['All','Krishna','Radha Krishna','Shiva','Devi','Durga','Vishnu','Ganesha','Rama','Hanuman','Ayyappa','Murugan','Lakshmi','Saraswati','Temple'];
+let category='Krishna',kind='all',page=1,loading=false,lastQuery='',current=[];
+function query(){const typed=$('q').value.trim();const base=typed||category;return (base==='All'?'Hindu devotional deity':base)+' Hindu devotional traditional art'}
+function setStatus(t,err=false){$('status').textContent=t;$('status').className='status'+(err?' err':'')}
+function card(item){
+ const el=document.createElement('article');el.className='tile';
+ const im=document.createElement('img');im.loading='lazy';im.src=item.thumb;im.alt=item.title;im.onerror=()=>im.style.display='none';
+ const cap=document.createElement('div');cap.className='cap';cap.textContent=item.title;
+ const sm=document.createElement('small');sm.textContent=item.type==='video'?'▶ Long video · Internet Archive':('Image · '+(item.creator||'Openverse')+' · '+(item.license||'license details'));cap.append(sm);el.append(im,cap);el.onclick=()=>preview(item);$('gallery').append(el)
+}
+async function searchImages(q,append=false){
+ const url='https://api.openverse.org/v1/images/?'+new URLSearchParams({q,exclude_source:'wikimedia',page:String(page),page_size:'20',mature:'false'});
+ const r=await fetch(url);if(!r.ok)throw Error('Image service returned '+r.status);const d=await r.json();
+ const rows=(d.results||[]).map(x=>({type:'image',title:x.title||'Devotional image',url:x.url,thumb:x.thumbnail||x.url,creator:x.creator,license:x.license,source:x.foreign_landing_url,attribution:x.attribution}));
+ if(!append){current=rows;$('gallery').innerHTML=''}else current.push(...rows);
+ rows.forEach(card);return rows.length
+}
+async function searchVideos(q,append=false){
+ // Internet Archive Advanced Search: movie media only. Excludes unrelated document/audio results.
+ const query=q.replace(/[():]/g,' ')+' AND mediatype:movies';
+ const params=new URLSearchParams({q:query,'fl[]':'identifier','fl[]2':'title',rows:'18',page:String(page),output:'json'});
+ // URLSearchParams cannot repeat the same key from object consistently across browsers; construct fields explicitly.
+ const url='https://archive.org/advancedsearch.php?q='+encodeURIComponent(query)+'&fl[]=identifier&fl[]=title&rows=18&page='+page+'&output=json';
+ const r=await fetch(url);if(!r.ok)throw Error('Video search returned '+r.status);const d=await r.json();
+ const rows=(d.response?.docs||[]).map(x=>({type:'video',id:x.identifier,title:x.title||x.identifier,thumb:'https://archive.org/services/img/'+encodeURIComponent(x.identifier),url:'https://archive.org/embed/'+encodeURIComponent(x.identifier),source:'Internet Archive'}));
+ if(!append){current=rows;$('gallery').innerHTML=''}else current.push(...rows);
+ rows.forEach(card);return rows.length
+}
+async function run(append=false){
+ if(loading)return;loading=true;const q=query();if(!append){page=1;current=[];$('gallery').innerHTML='';$('empty').classList.add('hidden')}
+ lastQuery=q;setStatus(kind==='video'?'Searching long videos…':'Searching devotional images and videos…');
+ try{
+  let n=0;
+  if(kind==='all'||kind==='image')n+=await searchImages(q,append);
+  if(kind==='all'||kind==='video')n+=await searchVideos(q,append);
+  $('count').textContent=current.length+' results';$('empty').classList.toggle('hidden',current.length>0);
+  setStatus(current.length?'Showing '+current.length+' results. Scroll and tap a card to preview.':'No results found. Try a simpler deity name.');
+ }catch(e){setStatus('Could not load results: '+e.message+'. Please try again in a moment.',true);$('empty').classList.toggle('hidden',current.length>0)}
+ loading=false;
+}
+function preview(item){
+ $('mtitle').textContent=item.title;$('mbody').innerHTML='';$('mnote').textContent='';
+ if(item.type==='image'){
+  const im=document.createElement('img');im.src=item.url;im.alt=item.title;$('mbody').append(im);
+  const a=document.createElement('a');a.href=item.source||item.url;a.target='_blank';a.rel='noopener';a.textContent='View source, license & attribution ↗';a.style.color='var(--gold)';$('mbody').append(a);
+  $('mnote').textContent=(item.creator?'Creator: '+item.creator+'. ':'')+'License: '+(item.license||'Check source page')+'.';
+ }else{
+  const f=document.createElement('iframe');f.src=item.url;f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;$('mbody').append(f);
+  const a=document.createElement('a');a.href='https://archive.org/details/'+encodeURIComponent(item.id);a.target='_blank';a.rel='noopener';a.textContent='Open Internet Archive item ↗';a.style.color='var(--gold)';$('mbody').append(a);
+  $('mnote').textContent='Playback depends on the availability and embedding permissions of the Archive item.';
+ }
+ $('modal').classList.add('open')
+}
+$('close').onclick=()=>$('modal').classList.remove('open');$('modal').onclick=e=>{if(e.target.id==='modal')$('modal').classList.remove('open')};
+$('search').onclick=()=>run();$('q').addEventListener('keydown',e=>{if(e.key==='Enter')run()});
+cats.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c===category?' active':'');b.textContent=c;b.onclick=()=>{category=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));$('title').textContent=c==='All'?'Devotional Collection':c+' Collection';run()};$('chips').append(b)});
+document.querySelectorAll('[data-kind]').forEach(b=>b.onclick=()=>{kind=b.dataset.kind;document.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('[data-nav]').forEach(x=>x.classList.toggle('active',x.dataset.nav===kind));run()});
+document.querySelectorAll('[data-nav]').forEach(b=>b.onclick=()=>{kind=b.dataset.nav;document.querySelectorAll('[data-kind]').forEach(x=>x.classList.toggle('active',x.dataset.kind===kind));document.querySelectorAll('[data-nav]').forEach(x=>x.classList.toggle('active',x===b));run()});
+run();
+</script></body></html>
