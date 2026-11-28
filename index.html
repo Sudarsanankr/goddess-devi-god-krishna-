@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#100d18">
+<title>DIVINE DARSHAN — Free Devotional Search</title>
+<style>
+:root{--bg:#100d18;--panel:#1b1526;--panel2:#261d33;--gold:#edcc82;--text:#fff7e9;--muted:#b9aec7;--line:#40334e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,Arial;padding-bottom:75px}
+header{position:sticky;top:0;z-index:5;background:#100d18ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;align-items:center;gap:10px}
+.om{background:linear-gradient(135deg,#f8dfa0,#b98742);color:#291d2d;border-radius:13px;width:45px;height:45px;display:grid;place-items:center;font:29px Georgia}
+.brand b{display:block;color:var(--gold);letter-spacing:1px;font-size:17px}.brand small{color:var(--muted);letter-spacing:2px;font-size:9px}
+.wrap{max-width:1150px;margin:auto;padding:0 16px}.hero{padding:27px 0 17px;display:grid;grid-template-columns:1fr .8fr;gap:20px;align-items:center}.eyebrow{color:var(--gold);letter-spacing:2px;font-size:11px;font-weight:800}.hero h1{font:clamp(38px,6vw,64px)/1.02 Georgia;margin:10px 0}.hero p{color:var(--muted);max-width:580px}.hero-art{min-height:185px;border:1px solid #79603d;border-radius:23px;background:radial-gradient(circle at center,#63442d,#24182f 65%,#171321);display:grid;place-items:center;text-align:center;color:var(--gold);font:100px Georgia;position:relative}.hero-art span{position:absolute;bottom:13px;font:18px Georgia;color:#fff0d2}
+.searchbox{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:12px}.searchbox input{width:100%;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px;color:white;font-size:16px;outline:none}.actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.btn{border:0;border-radius:12px;padding:13px 12px;background:var(--gold);color:#24182a;font-weight:850;font-size:14px}.btn.alt{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.note{font-size:11px;color:var(--muted);padding:9px 3px;line-height:1.5}.chips{display:flex;gap:8px;overflow:auto;scrollbar-width:none;padding:8px 0 13px}.chip{white-space:nowrap;border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:9px 13px;border-radius:99px;font-weight:750}.chip.active{background:var(--gold);color:#24182a;border-color:var(--gold)}
+.tabs{display:flex;gap:8px;margin:12px 0}.tab{border:1px solid var(--line);background:var(--panel2);color:var(--muted);padding:9px 14px;border-radius:12px;font-weight:800}.tab.active{background:var(--gold);color:#24182a}
+.heading{font:25px Georgia;margin:22px 0 8px}.info{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:15px;color:var(--muted);font-size:13px;line-height:1.65}.info strong{color:var(--gold)}.info ul{padding-left:19px;margin:8px 0}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}.quick a{display:block;text-decoration:none;text-align:center;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;color:var(--text);font-weight:800}.quick a span{display:block;color:var(--muted);font-size:10px;font-weight:500;margin-top:3px}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:25px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#100d18f5;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:11px;z-index:6}nav button{border:0;background:none;color:var(--muted);font-weight:700}nav button.active{color:var(--gold)}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-art{min-height:125px;font-size:70px}.actions{grid-template-columns:1fr}.wrap{padding:0 13px}}
+</style></head>
+<body>
+<header><div class="om">ॐ</div><div class="brand"><b>DIVINE DARSHAN</b><small>GODDESS • DEVI • GOD • KRISHNA</small></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">FREE DEVOTIONAL DISCOVERY</div><h1>Discover the divine.</h1><p>Search devotional images and long videos with no API keys, no uploads and no Wikimedia.</p><div class="eyebrow">MADE BY SUDARSANAN K R</div></div><div class="hero-art">ॐ<span>Faith • Devotion • Wisdom</span></div></section>
+<section class="searchbox"><input id="query" placeholder="Search Krishna, Radha Krishna, Durga, Shiva temple…"><div class="actions"><button class="btn" id="imageSearch">▧ Search Images</button><button class="btn alt" id="videoSearch">▶ Search Long Videos</button></div><div class="note">Searches open in Google Images or YouTube. No API key or account setup is needed for basic searching.</div></section>
+<div class="heading">Choose a divine category</div><div class="chips" id="chips"></div>
+<div class="tabs"><button class="tab active" id="allTab">All</button><button class="tab" id="imgTab">Images</button><button class="tab" id="vidTab">Long videos</button></div>
+<div class="heading" id="categoryTitle">Explore devotional content</div>
+<div class="info"><strong>How this free search works</strong><ul><li><b>Images:</b> opens a visual image-results page in Google Images.</li><li><b>Long videos:</b> opens YouTube search with the long-duration filter.</li><li><b>Correct deity visuals:</b> include the deity name and a specific style such as traditional painting, temple photo, sculpture or devotional artwork, then inspect the result before using it.</li></ul>Without an official search API or a permitted search provider, external image/video results cannot reliably be embedded as a Pinterest-style gallery inside this website. This version avoids fake or random images.</div>
+<div class="quick"><a id="quickImg" href="#" target="_blank" rel="noopener">Open image results <span>Google Images</span></a><a id="quickVid" href="#" target="_blank" rel="noopener">Open long videos <span>YouTube</span></a></div>
+</main>
+<footer>DIVINE DARSHAN · Devotional Discovery<br>Made with devotion by Sudarsanan K R</footer>
+<nav><button class="active" id="homeNav">⌂ Home</button><button id="imageNav">▧ Images</button><button id="videoNav">▶ Videos</button></nav>
+<script>
+const $=id=>document.getElementById(id);
+const categories=['All','Krishna','Radha Krishna','Shiva','Devi','Durga','Vishnu','Ganesha','Rama','Hanuman','Ayyappa','Murugan','Lakshmi','Saraswati','Temple'];
+let category='All',mode='all';
+function fullQuery(){let q=$('query').value.trim();if(category!=='All')q=(category+' '+q).trim();if(!q)q=category==='All'?'Hindu devotional deity temple spiritual images':category+' devotional';return q}
+function imageUrl(){return 'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(fullQuery()+' authentic devotional image')}
+function videoUrl(){return 'https://www.youtube.com/results?search_query='+encodeURIComponent(fullQuery()+' devotional')+'&sp=EgIYAg%253D%253D'}
+function updateLinks(){$('quickImg').href=imageUrl();$('quickVid').href=videoUrl();$('categoryTitle').textContent=category==='All'?'Explore devotional content':category+' collection'}
+function searchImages(){updateLinks();window.open(imageUrl(),'_blank','noopener')}
+function searchVideos(){updateLinks();window.open(videoUrl(),'_blank','noopener')}
+$('imageSearch').onclick=searchImages;$('videoSearch').onclick=searchVideos;
+$('query').addEventListener('keydown',e=>{if(e.key==='Enter'){mode==='video'?searchVideos():searchImages()}});
+categories.forEach(c=>{let b=document.createElement('button');b.className='chip'+(c==='All'?' active':'');b.textContent=c;b.onclick=()=>{category=c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));updateLinks()};$('chips').append(b)});
+function setMode(m){mode=m;document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));if(m==='all'){$('allTab').classList.add('active');$('homeNav').classList.add('active')}if(m==='image'){$('imgTab').classList.add('active');$('imageNav').classList.add('active');searchImages()}if(m==='video'){$('vidTab').classList.add('active');$('videoNav').classList.add('active');searchVideos()}}
+$('allTab').onclick=()=>setMode('all');$('imgTab').onclick=()=>setMode('image');$('vidTab').onclick=()=>setMode('video');$('homeNav').onclick=()=>setMode('all');$('imageNav').onclick=()=>setMode('image');$('videoNav').onclick=()=>setMode('video');updateLinks();
+</script></body></html>
